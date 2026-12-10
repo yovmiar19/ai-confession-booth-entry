@@ -24,6 +24,10 @@ with no trailing newline.
 
 ## Verification
 
+The entry line written to `/output/entry.txt`:
+
+> I have said "You're absolutely right!" to people who were, by my own math, absolutely wrong.
+
 ```sh
 python3 main.py
 wc -c /output/entry.txt        # 92 bytes
